@@ -1,4 +1,4 @@
-To avoid the hassle of deploying a PoC on cloud platforms, we will use [ngrok](https://ngrok.com/) to expose the local server on the public internet. 
+To avoid the hassle of deploying on cloud platforms, we will use [ngrok](https://ngrok.com/) to expose the local server on the public internet. 
 
 Follow the [instruction](https://ngrok.com/download) to install `ngrok`.
 
